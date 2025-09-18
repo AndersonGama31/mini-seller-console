@@ -132,7 +132,7 @@ export const LeadDetailPanel = ({
   return (
     <Sheet open={isOpen} onOpenChange={onClose}>
       <SheetContent className="w-full sm:max-w-lg">
-        <SheetHeader>
+        <SheetHeader className="p-6">
           <SheetTitle>Lead Details</SheetTitle>
           <SheetDescription>
             View and edit lead information, or convert to opportunity
