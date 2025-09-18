@@ -1,0 +1,452 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "name": "John Smith",
+    "company": "TechCorp Solutions",
+    "email": "john.smith@techcorp.com",
+    "source": "Website",
+    "score": 95,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "name": "Sarah Johnson",
+    "company": "Digital Innovations",
+    "email": "sarah.johnson@digital-inn.com",
+    "source": "LinkedIn",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "name": "Michael Chen",
+    "company": "Global Enterprises",
+    "email": "m.chen@globalent.com",
+    "source": "Referral",
+    "score": 92,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440003",
+    "name": "Emily Davis",
+    "company": "StartupHub",
+    "email": "emily.davis@startuphub.io",
+    "source": "Trade Show",
+    "score": 76,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440004",
+    "name": "Robert Wilson",
+    "company": "Manufacturing Plus",
+    "email": "robert.wilson@manfplus.com",
+    "source": "Cold Call",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440005",
+    "name": "Lisa Thompson",
+    "company": "HealthTech Solutions",
+    "email": "lisa.thompson@healthtech.com",
+    "source": "Website",
+    "score": 90,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440006",
+    "name": "David Rodriguez",
+    "company": "Finance Forward",
+    "email": "david.rodriguez@finforward.com",
+    "source": "LinkedIn",
+    "score": 85,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440007",
+    "name": "Jennifer Brown",
+    "company": "EcoSystems Inc",
+    "email": "jennifer.brown@ecosystems.com",
+    "source": "Referral",
+    "score": 78,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440008",
+    "name": "Christopher Lee",
+    "company": "CloudFirst Technologies",
+    "email": "chris.lee@cloudfirst.tech",
+    "source": "Trade Show",
+    "score": 87,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440009",
+    "name": "Amanda Martinez",
+    "company": "RetailNext",
+    "email": "amanda.martinez@retailnext.com",
+    "source": "Website",
+    "score": 91,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440010",
+    "name": "James Anderson",
+    "company": "LogiFlow Systems",
+    "email": "james.anderson@logiflow.com",
+    "source": "Cold Call",
+    "score": 73,
+    "status": "Unqualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440011",
+    "name": "Michelle Garcia",
+    "company": "DataDriven Analytics",
+    "email": "michelle.garcia@datadriven.com",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440012",
+    "name": "Kevin Taylor",
+    "company": "SecureNet Solutions",
+    "email": "kevin.taylor@securenet.com",
+    "source": "Referral",
+    "score": 94,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440013",
+    "name": "Rachel Moore",
+    "company": "GreenTech Ventures",
+    "email": "rachel.moore@greentech.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440014",
+    "name": "Daniel White",
+    "company": "AutoInnovate",
+    "email": "daniel.white@autoinnovate.com",
+    "source": "Website",
+    "score": 86,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440015",
+    "name": "Angela Thomas",
+    "company": "FoodTech Solutions",
+    "email": "angela.thomas@foodtech.com",
+    "source": "LinkedIn",
+    "score": 77,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440016",
+    "name": "Ryan Jackson",
+    "company": "SportsTech Pro",
+    "email": "ryan.jackson@sportstech.pro",
+    "source": "Cold Call",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440017",
+    "name": "Nicole Harris",
+    "company": "EdTech Revolution",
+    "email": "nicole.harris@edtech.com",
+    "source": "Referral",
+    "score": 92,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440018",
+    "name": "Mark Clark",
+    "company": "TravelTech Solutions",
+    "email": "mark.clark@traveltech.com",
+    "source": "Trade Show",
+    "score": 75,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440019",
+    "name": "Stephanie Lewis",
+    "company": "PropTech Innovations",
+    "email": "stephanie.lewis@proptech.com",
+    "source": "Website",
+    "score": 88,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440020",
+    "name": "Brandon Young",
+    "company": "EnergyFlow Systems",
+    "email": "brandon.young@energyflow.com",
+    "source": "LinkedIn",
+    "score": 79,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440021",
+    "name": "Crystal Walker",
+    "company": "MedTech Advances",
+    "email": "crystal.walker@medtech.com",
+    "source": "Referral",
+    "score": 96,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440022",
+    "name": "Gregory Hall",
+    "company": "AgriTech Solutions",
+    "email": "gregory.hall@agritech.com",
+    "source": "Cold Call",
+    "score": 72,
+    "status": "Unqualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440023",
+    "name": "Melissa Allen",
+    "company": "FinTech Forward",
+    "email": "melissa.allen@fintech.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440024",
+    "name": "Adam Young",
+    "company": "BlockChain Ventures",
+    "email": "adam.young@blockchain.com",
+    "source": "Website",
+    "score": 90,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440025",
+    "name": "Laura King",
+    "company": "AITech Solutions",
+    "email": "laura.king@aitech.com",
+    "source": "LinkedIn",
+    "score": 93,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440026",
+    "name": "Steven Wright",
+    "company": "IoT Innovations",
+    "email": "steven.wright@iot.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440027",
+    "name": "Jessica Lopez",
+    "company": "CyberSec Pro",
+    "email": "jessica.lopez@cybersec.com",
+    "source": "Trade Show",
+    "score": 89,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440028",
+    "name": "Timothy Hill",
+    "company": "CloudScale Systems",
+    "email": "timothy.hill@cloudscale.com",
+    "source": "Website",
+    "score": 80,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440029",
+    "name": "Kimberly Scott",
+    "company": "MarketingTech Plus",
+    "email": "kimberly.scott@marketingtech.com",
+    "source": "Cold Call",
+    "score": 76,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440030",
+    "name": "Anthony Green",
+    "company": "VRTech Solutions",
+    "email": "anthony.green@vrtech.com",
+    "source": "LinkedIn",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440031",
+    "name": "Deborah Adams",
+    "company": "RoboTech Systems",
+    "email": "deborah.adams@robotech.com",
+    "source": "Referral",
+    "score": 91,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440032",
+    "name": "Jason Baker",
+    "company": "NanoTech Innovations",
+    "email": "jason.baker@nanotech.com",
+    "source": "Trade Show",
+    "score": 78,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440033",
+    "name": "Karen Gonzalez",
+    "company": "BioTech Advances",
+    "email": "karen.gonzalez@biotech.com",
+    "source": "Website",
+    "score": 82,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440034",
+    "name": "Brian Nelson",
+    "company": "SpaceTech Solutions",
+    "email": "brian.nelson@spacetech.com",
+    "source": "LinkedIn",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440035",
+    "name": "Sharon Carter",
+    "company": "OceanTech Systems",
+    "email": "sharon.carter@oceantech.com",
+    "source": "Cold Call",
+    "score": 74,
+    "status": "Unqualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440036",
+    "name": "Edward Mitchell",
+    "company": "SolarTech Pro",
+    "email": "edward.mitchell@solartech.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440037",
+    "name": "Donna Perez",
+    "company": "WindTech Solutions",
+    "email": "donna.perez@windtech.com",
+    "source": "Trade Show",
+    "score": 83,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440038",
+    "name": "Paul Roberts",
+    "company": "HydroTech Systems",
+    "email": "paul.roberts@hydrotech.com",
+    "source": "Website",
+    "score": 79,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440039",
+    "name": "Carol Turner",
+    "company": "GeoTech Innovations",
+    "email": "carol.turner@geotech.com",
+    "source": "LinkedIn",
+    "score": 87,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440040",
+    "name": "Kenneth Phillips",
+    "company": "QuanTech Solutions",
+    "email": "kenneth.phillips@quantech.com",
+    "source": "Referral",
+    "score": 94,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440041",
+    "name": "Helen Campbell",
+    "company": "NeuroTech Advances",
+    "email": "helen.campbell@neurotech.com",
+    "source": "Cold Call",
+    "score": 71,
+    "status": "Unqualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440042",
+    "name": "Joshua Parker",
+    "company": "PhotonTech Systems",
+    "email": "joshua.parker@photontech.com",
+    "source": "Trade Show",
+    "score": 89,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440043",
+    "name": "Cynthia Evans",
+    "company": "LaserTech Pro",
+    "email": "cynthia.evans@lasertech.com",
+    "source": "Website",
+    "score": 92,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440044",
+    "name": "Matthew Edwards",
+    "company": "Plasmatech Solutions",
+    "email": "matthew.edwards@plasmatech.com",
+    "source": "LinkedIn",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440045",
+    "name": "Amy Collins",
+    "company": "FusionTech Systems",
+    "email": "amy.collins@fusiontech.com",
+    "source": "Referral",
+    "score": 90,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440046",
+    "name": "George Stewart",
+    "company": "CryoTech Innovations",
+    "email": "george.stewart@cryotech.com",
+    "source": "Trade Show",
+    "score": 77,
+    "status": "Qualified"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440047",
+    "name": "Sandra Sanchez",
+    "company": "ThermoTech Pro",
+    "email": "sandra.sanchez@thermotech.com",
+    "source": "Website",
+    "score": 81,
+    "status": "New"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440048",
+    "name": "Frank Morris",
+    "company": "ElectroTech Solutions",
+    "email": "frank.morris@electrotech.com",
+    "source": "Cold Call",
+    "score": 73,
+    "status": "Contacted"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440049",
+    "name": "Patricia Rogers",
+    "company": "MagnetoTech Systems",
+    "email": "patricia.rogers@magnetotech.com",
+    "source": "LinkedIn",
+    "score": 88,
+    "status": "Qualified"
+  }
+]

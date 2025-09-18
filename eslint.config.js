@@ -56,10 +56,9 @@ export default tseslint.config([
       },
     },
     rules: {
-      // React rules
-      'react/react-in-jsx-scope': 'off', // Not needed in React 17+
-      'react/prop-types': 'off', // We use TypeScript
-      'react/jsx-uses-react': 'off', // Not needed in React 17+
+      'react/react-in-jsx-scope': 'off',
+      'react/prop-types': 'off',
+      'react/jsx-uses-react': 'off',
       'react/jsx-uses-vars': 'error',
       'react/jsx-key': 'error',
       'react/jsx-no-duplicate-props': 'error',
@@ -69,16 +68,13 @@ export default tseslint.config([
       'react/no-direct-mutation-state': 'error',
       'react/no-unused-state': 'warn',
 
-      // React Hooks rules
       ...reactHooks.configs.recommended.rules,
 
-      // React Refresh rules
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },
       ],
 
-      // TypeScript rules
       '@typescript-eslint/no-unused-vars': [
         'error',
         { argsIgnorePattern: '^_' },
@@ -87,9 +83,8 @@ export default tseslint.config([
       '@typescript-eslint/explicit-module-boundary-types': 'off',
       '@typescript-eslint/no-explicit-any': 'warn',
 
-      // Import rules
       'import/no-duplicates': 'error',
-      'import/no-unresolved': 'off', // TypeScript handles this
+      'import/no-unresolved': 'off',
       'import/order': [
         'warn',
         {
@@ -109,18 +104,15 @@ export default tseslint.config([
         },
       ],
 
-      // Accessibility rules
       'jsx-a11y/alt-text': 'error',
       'jsx-a11y/anchor-has-content': 'error',
       'jsx-a11y/anchor-is-valid': 'error',
       'jsx-a11y/click-events-have-key-events': 'warn',
       'jsx-a11y/no-static-element-interactions': 'warn',
 
-      // Prettier rules
       'prettier/prettier': 'error',
 
-      // General rules
-      'no-console': 'warn',
+      'no-console': 'off',
       'no-debugger': 'warn',
       'prefer-const': 'error',
       'no-var': 'error',
